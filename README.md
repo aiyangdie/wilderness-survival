@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/covers/13-wilderness-survival.jpg" alt="wilderness-survival 项目封面" width="100%"></p>
+
 # 荒野生存 (Wilderness Survival)
 
 多版本荒野生存游戏项目：**v1 经典 2D** 稳定版 + **v3 拟真 3D** 开发版。
